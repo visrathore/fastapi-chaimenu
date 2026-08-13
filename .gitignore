@@ -1,0 +1,38 @@
+# 1. Environment Variables & Secrets (CRITICAL)
+.env
+.env.*
+!.env.example
+secrets.json
+
+# 2. Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# 3. Python Cache and Byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 4. Local Database Files (SQLite / Docker volumes)
+*.sqlite3
+*.db
+/postgres_data/
+
+# 5. Application Logs
+*.log
+logs/
+
+# 6. Testing & Code Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# 7. IDEs and OS-specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
